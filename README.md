@@ -22,9 +22,10 @@
 
 ## 👨‍💻 About Me
 
-Early-career engineering graduate currently training in **Python Full Stack Development** at QSpiders, Bengaluru. I combine a **mechanical engineering** foundation with hands-on exposure to **manufacturing quality control** and **CAD modelling**, and I enjoy applying structured problem-solving to both software and engineering workflows.
+Engineering graduate with 9 months of industry experience as a **Quality Engineer**, currently training in **Python Full Stack Development** at QSpiders, Bengaluru. I combine a **mechanical engineering** foundation with hands-on exposure to **manufacturing quality control** and **CAD modelling**, and I enjoy applying structured problem-solving to both software and engineering workflows.
 
 - 🎓 B.E. Mechanical Engineering (2023–2026), Adhiyamaan College of Engineering, Hosur
+- 💼 9 months of experience as a **Quality Engineer** at Sandhar Ascast Pvt. Ltd., Hosur
 - 🌱 Currently learning Python, SQL and full-stack web development
 - 🎯 Looking for an **entry-level role** in Python / software development
 - 📍 Hosur / Bengaluru, India
@@ -79,6 +80,14 @@ Early-career engineering graduate currently training in **Python Full Stack Deve
 ---
 
 ## 💼 Experience
+
+### Work Experience
+
+| Period | Organization | Role | What I did |
+|--------|--------------|------|------------|
+| 17 Dec 2025 – 03 Sep 2026 (9 months) | **Sandhar Ascast Pvt. Ltd., Hosur** | **Quality Engineer** | Quality control and inspection of manufactured components, defect analysis and quality improvement activities |
+
+### Internships & Industrial Training
 
 | Period | Organization | What I did |
 |--------|--------------|------------|
