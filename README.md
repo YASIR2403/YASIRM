@@ -1,5 +1,7 @@
 <!-- ===== Animated waving header ===== -->
-<img width="100%" src="./assets/header.svg" alt="Yasir M header"/>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:36BCF7&height=200&section=header&text=Yasir%20M&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Yasir M header"/>
+</div>
 
 <!-- ===== Typing animation ===== -->
 <div align="center">
@@ -10,9 +12,9 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=YASIR2403&label=Profile%20Views&color=0e75b6&style=flat)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yasir%20M-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasir-m-5a2097270)
-[![Email](https://img.shields.io/badge/Email-yasirmech047%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:yasirmech047@gmail.com)
+<img src="https://komarev.com/ghpvc/?username=YASIR2403&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+<a href="https://linkedin.com/in/yasir-m-5a2097270"><img src="https://img.shields.io/badge/LinkedIn-Yasir%20M-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yasirmech047@gmail.com"><img src="https://img.shields.io/badge/Email-yasirmech047%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -98,10 +100,16 @@ Early-career engineering graduate currently training in **Python Full Stack Deve
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YASIR2403&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YASIR2403&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YASIR2403&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YASIR2403&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages"/>
+
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=YASIR2403&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=YASIR2403&theme=tokyonight&no-frame=true&column=6" alt="Trophies"/>
 
 </div>
 
@@ -113,10 +121,10 @@ I'm open to entry-level opportunities, collaborations, and learning from others.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yasir-m-5a2097270)
-[![Gmail](https://img.shields.io/badge/Send%20me-an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasirmech047@gmail.com)
+<a href="https://linkedin.com/in/yasir-m-5a2097270"><img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:yasirmech047@gmail.com"><img src="https://img.shields.io/badge/Send%20me-an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
 </div>
 
 <!-- ===== Animated waving footer ===== -->
-<img width="100%" src="./assets/footer.svg" alt="footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0e75b6&height=120&section=footer" alt="footer"/>
